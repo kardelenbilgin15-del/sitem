@@ -1,0 +1,290 @@
+/* Google Fonts: Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-color: #F6F7F2;
+  --text-color: #1A1A1A;
+  --accent-color: #8C5A3E;
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --container-width: 1080px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-color);
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.7;
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Baglantilar - Vurgu rengi yalnizca baglantilarda */
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+a:hover, a:focus {
+  opacity: 0.75;
+  text-decoration: underline;
+}
+
+/* Sabit Ust Menu */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: var(--bg-color);
+  padding: 32px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-color);
+  letter-spacing: -0.02em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 0.95rem;
+}
+
+/* Konteyner ve Genel Bolum Duzeni */
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.section {
+  padding: 140px 0;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 48px;
+}
+
+/* 1. Bolum: Kapak */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 0 80px 0;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.hero-image-wrapper {
+  width: 100%;
+  max-height: 520px;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.hero-tagline {
+  font-size: 1.35rem;
+  font-weight: 400;
+  opacity: 0.9;
+  max-width: 680px;
+}
+
+/* 2. Bolum: Hakkimda */
+.about-grid {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.about-image-wrapper {
+  flex: 0 0 320px;
+}
+
+.about-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+.about-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about-text p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+
+/* 3. Bolum: Ilgi Alanlarim */
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 56px;
+}
+
+.interest-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.interest-image-wrapper {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.interest-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.interest-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.interest-description {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* 4. Bolum: Iletisim */
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 640px;
+}
+
+.contact-text {
+  font-size: 1.15rem;
+}
+
+.contact-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.contact-links a {
+  font-size: 1.1rem;
+}
+
+/* Sayfa Alti (Footer) */
+.footer {
+  padding: 80px 0 60px 0;
+  text-align: center;
+}
+
+.ai-notice {
+  font-size: 0.85rem;
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+/* Mobil / Tablet Uyumlulugu */
+@media (max-width: 860px) {
+  .navbar {
+    padding: 24px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .section {
+    padding: 90px 0;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-tagline {
+    font-size: 1.15rem;
+  }
+
+  .about-grid {
+    flex-direction: column;
+    gap: 40px;
+    align-items: flex-start;
+  }
+
+  .about-image-wrapper {
+    flex: 0 0 auto;
+    width: 220px;
+  }
+
+  .interests-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+/* Hareketi Azaltma Tercihi (prefers-reduced-motion) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
